@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.saaslister/saaslister",
+  "title": "SaaSLister",
+  "description": "Submit your SaaS or AI tool to directories with your own AI, and track what goes live.",
+  "version": "1.0.0",
+  "websiteUrl": "https://saaslister.co/",
+  "icons": [
+    { "src": "https://saaslister.co/static/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://saaslister.co/mcp" }
+  ],
+  "repository": {
+    "url": "https://github.com/ninecatlife/saaslister-mcp",
+    "source": "github"
+  }
+}
