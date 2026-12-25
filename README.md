@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/logo.png" width="96" alt="SaaSLister logo"></p>
 
 # SaaSLister MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ninecatlife-saaslister-mcp-f3fcb2c1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ninecatlife-saaslister-mcp-f3fcb2c1)
+
 
 Submit your SaaS, startup, AI tool or MCP server to directories with **Claude, ChatGPT, Codex, Cursor or VS Code**, and keep track of where it went live.
 
